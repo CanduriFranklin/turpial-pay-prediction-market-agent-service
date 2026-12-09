@@ -1,0 +1,7 @@
+Repository             : turpial-pay-prediction-market-agent-service
+Rights Holder          : Franklin David Canduri Presilla — CANDURI TECHNOLOGY (F.P.)
+GPG Fingerprint        : 654EE55DDA0A65D38CDE3C50B3A9446D47BF8043
+GPG Key ID             : B3A9446D47BF8043
+LICENSE SHA-256        : 62ad910686dd5454894729b49710e8a8387371b0e53cf327d32aa05d1eb4fd65
+LICENSE.asc SHA-256    : c47af7150852711a44bffee2ea55fd3e7065fdc262c3dd7b371c27fa1ceec222
+Generated (UTC)        : 2026-12-09T00:45:29Z
